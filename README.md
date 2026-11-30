@@ -1,4 +1,6 @@
-<!-- ================= HEADER ================= -->
+<!-- ====================================================== -->
+<!--                    HEADER SECTION                      -->
+<!-- ====================================================== -->
 
 <div align="center">
 
@@ -22,19 +24,23 @@
 
 ---
 
-<!-- ================= ABOUT ME ================= -->
+<!-- ====================================================== -->
+<!--                     ABOUT ME                           -->
+<!-- ====================================================== -->
 
 # 👨‍💻 About Me
 
 Hello! I'm **Adarsh Ranjan**, a Computer Science Engineering graduate from **Chitkara University**, passionate about Software Engineering, DevOps, and Cloud Computing.
 
-I enjoy building applications, exploring cloud infrastructure, and understanding how modern applications are deployed, managed, and scaled.
+I enjoy building applications, exploring cloud infrastructure, and understanding how modern applications are developed, deployed, managed, and scaled.
 
 Currently, I'm focusing on developing practical skills in **AWS, Linux, Docker, CI/CD, Jenkins, Terraform, and Kubernetes**.
 
+My goal is to understand the complete software delivery lifecycle — from writing code to deploying, automating, and monitoring applications in production environments.
+
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🎯 Professional Focus
 
@@ -46,7 +52,8 @@ Currently, I'm focusing on developing practical skills in **AWS, Linux, Docker, 
 - Infrastructure as Code
 
 </td>
-<td width="50%">
+
+<td width="50%" valign="top">
 
 ### ⚡ Currently Exploring
 
@@ -62,15 +69,15 @@ Currently, I'm focusing on developing practical skills in **AWS, Linux, Docker, 
 </tr>
 </table>
 
-> 💡 My goal is to understand the complete software delivery lifecycle — from development to deployment, automation, and production monitoring.
-
 ---
 
-<!-- ================= TECH STACK ================= -->
+<!-- ====================================================== -->
+<!--                    TECH STACK                          -->
+<!-- ====================================================== -->
 
 # 🛠️ Tech Stack & Technologies
 
-### 💻 Programming & Development
+### 💻 Programming Languages & Development
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=java,cpp,js,python,html,css,react,nodejs,express,mongodb,mysql" />
@@ -85,12 +92,14 @@ Currently, I'm focusing on developing practical skills in **AWS, Linux, Docker, 
 ### 🔧 Development Tools
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=vscode,postman,mongodb,mysql,postgres,github" />
+<img src="https://skillicons.dev/icons?i=vscode,postman,github,mongodb,mysql,postgres" />
 </p>
 
 ---
 
-<!-- ================= AWS ================= -->
+<!-- ====================================================== -->
+<!--                     AWS SKILLS                         -->
+<!-- ====================================================== -->
 
 # ☁️ AWS Cloud Skills
 
@@ -119,6 +128,7 @@ Currently, I'm focusing on developing practical skills in **AWS, Linux, Docker, 
 - VPC Endpoints
 
 </td>
+
 <td width="50%" valign="top">
 
 ### 🔐 Security & Database
@@ -141,7 +151,9 @@ Currently, I'm focusing on developing practical skills in **AWS, Linux, Docker, 
 
 ---
 
-<!-- ================= DEVOPS ================= -->
+<!-- ====================================================== -->
+<!--                    DEVOPS SKILLS                       -->
+<!-- ====================================================== -->
 
 # ⚙️ DevOps & Infrastructure
 
@@ -173,17 +185,20 @@ Currently, I'm focusing on developing practical skills in **AWS, Linux, Docker, 
 
 ---
 
-<!-- ================= PROJECTS ================= -->
+<!-- ====================================================== -->
+<!--                    PROJECTS                            -->
+<!-- ====================================================== -->
 
 # 🚀 Featured Projects
 
-### 🤖 01. Imagify — AI Image Generation Platform
+## 🤖 01. Imagify — AI Image Generation Platform
 
 <p>
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express"/>
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/ClipDrop_API-6C63FF?style=flat-square"/>
 </p>
 
 A full-stack AI image generation platform that transforms text prompts into AI-generated images.
@@ -199,7 +214,7 @@ A full-stack AI image generation platform that transforms text prompts into AI-g
 
 ---
 
-### 🏠 02. HomeScout — Rental & Home Services Platform
+## 🏠 02. HomeScout — Rental & Home Services Platform
 
 <p>
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
@@ -221,7 +236,7 @@ A full-stack platform designed to connect users with rental properties and home 
 
 ---
 
-### 🤖 03. Jarvis — AI-Powered Voice Assistant
+## 🤖 03. Jarvis — AI-Powered Voice Assistant
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
@@ -241,7 +256,9 @@ A Python-based voice assistant capable of executing supported system commands an
 
 ---
 
-<!-- ================= DEVOPS PROJECTS ================= -->
+<!-- ====================================================== -->
+<!--                  DEVOPS PROJECTS                       -->
+<!-- ====================================================== -->
 
 # 🐳 DevOps & Cloud Projects
 
@@ -280,33 +297,51 @@ A Python-based voice assistant capable of executing supported system commands an
 
 ---
 
-<!-- ================= DEVOPS LIFECYCLE ================= -->
+<!-- ====================================================== -->
+<!--                    DEVOPS LIFECYCLE                    -->
+<!-- ====================================================== -->
 
 # 🔄 DevOps Lifecycle
 
 <p align="center">
 
 <img src="https://img.shields.io/badge/01_Development-20232A?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+
 <br/>⬇️<br/>
+
 <img src="https://img.shields.io/badge/02_Version_Control-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+
 <br/>⬇️<br/>
+
 <img src="https://img.shields.io/badge/03_CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+
 <br/>⬇️<br/>
+
 <img src="https://img.shields.io/badge/04_Containerization-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+
 <br/>⬇️<br/>
+
 <img src="https://img.shields.io/badge/05_Cloud_Deployment-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+
 <br/>⬇️<br/>
+
 <img src="https://img.shields.io/badge/06_Orchestration-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+
 <br/>⬇️<br/>
+
 <img src="https://img.shields.io/badge/07_Monitoring-4B8BBE?style=for-the-badge&logo=grafana&logoColor=white"/>
+
 <br/>⬇️<br/>
+
 <img src="https://img.shields.io/badge/08_Production-00A86B?style=for-the-badge&logo=linux&logoColor=white"/>
 
 </p>
 
 ---
 
-<!-- ================= LEARNING ================= -->
+<!-- ====================================================== -->
+<!--                   CURRENTLY LEARNING                   -->
+<!-- ====================================================== -->
 
 # 📚 Currently Learning
 
@@ -319,6 +354,7 @@ A Python-based voice assistant capable of executing supported system commands an
 **Linux**
 
 </td>
+
 <td align="center" width="25%">
 
 <img src="https://skillicons.dev/icons?i=docker" width="45"/>
@@ -326,6 +362,7 @@ A Python-based voice assistant capable of executing supported system commands an
 **Docker**
 
 </td>
+
 <td align="center" width="25%">
 
 <img src="https://skillicons.dev/icons?i=jenkins" width="45"/>
@@ -333,6 +370,7 @@ A Python-based voice assistant capable of executing supported system commands an
 **Jenkins**
 
 </td>
+
 <td align="center" width="25%">
 
 <img src="https://skillicons.dev/icons?i=aws" width="45"/>
@@ -341,6 +379,7 @@ A Python-based voice assistant capable of executing supported system commands an
 
 </td>
 </tr>
+
 <tr>
 <td align="center">
 
@@ -349,6 +388,7 @@ A Python-based voice assistant capable of executing supported system commands an
 **Terraform**
 
 </td>
+
 <td align="center">
 
 <img src="https://skillicons.dev/icons?i=kubernetes" width="45"/>
@@ -356,6 +396,7 @@ A Python-based voice assistant capable of executing supported system commands an
 **Kubernetes**
 
 </td>
+
 <td align="center">
 
 <img src="https://skillicons.dev/icons?i=bash" width="45"/>
@@ -363,6 +404,7 @@ A Python-based voice assistant capable of executing supported system commands an
 **Bash**
 
 </td>
+
 <td align="center">
 
 <img src="https://skillicons.dev/icons?i=nginx" width="45"/>
@@ -375,7 +417,9 @@ A Python-based voice assistant capable of executing supported system commands an
 
 ---
 
-<!-- ================= ROADMAP ================= -->
+<!-- ====================================================== -->
+<!--                     ROADMAP                            -->
+<!-- ====================================================== -->
 
 # 🗺️ My DevOps Roadmap
 
@@ -411,7 +455,9 @@ A Python-based voice assistant capable of executing supported system commands an
 
 ---
 
-<!-- ================= ACHIEVEMENTS ================= -->
+<!-- ====================================================== -->
+<!--                    ACHIEVEMENTS                        -->
+<!-- ====================================================== -->
 
 # 🏆 Achievements
 
@@ -420,15 +466,15 @@ A Python-based voice assistant capable of executing supported system commands an
 
 ---
 
-<!-- ================= GITHUB STATS ================= -->
+<!-- ====================================================== -->
+<!--                   GITHUB ANALYTICS                     -->
+<!-- ====================================================== -->
 
 # 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=adarshranjan36&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adarshranjan36&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adarshranjan36&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="55%"/>
 
 </div>
 
@@ -438,7 +484,7 @@ A Python-based voice assistant capable of executing supported system commands an
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=adarshranjan36&theme=tokyonight&hide_border=true&background=0D1117" width="75%"/>
+<img src="https://streak-stats.demolab.com/?user=adarshranjan36&theme=tokyonight&hide_border=true&background=0D1117" width="75%"/>
 
 </div>
 
@@ -454,7 +500,7 @@ A Python-based voice assistant capable of executing supported system commands an
 
 ---
 
-# 📈 Contribution Graph
+# 📈 Contribution Activity
 
 <div align="center">
 
@@ -464,13 +510,15 @@ A Python-based voice assistant capable of executing supported system commands an
 
 ---
 
-<!-- ================= CAREER OBJECTIVE ================= -->
+<!-- ====================================================== -->
+<!--                    CAREER OBJECTIVE                    -->
+<!-- ====================================================== -->
 
 # 💼 Career Objective
 
 I'm looking for opportunities in **DevOps Engineering, Cloud Engineering, and Software Engineering** where I can apply my technical knowledge, work on real-world infrastructure challenges, and contribute to building scalable and reliable applications.
 
-My areas of interest include:
+### Areas of Interest
 
 - ☁️ Cloud Infrastructure & AWS
 - 🐧 Linux System Administration
@@ -484,11 +532,13 @@ My long-term goal is to become a skilled **DevOps / Cloud Engineer** with the ab
 
 ---
 
-<!-- ================= CONNECT ================= -->
+<!-- ====================================================== -->
+<!--                      CONTACT                           -->
+<!-- ====================================================== -->
 
 # 🤝 Let's Connect
 
-<p align="center">
+<div align="center">
 
 <a href="https://github.com/adarshranjan36">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -498,9 +548,13 @@ My long-term goal is to become a skilled **DevOps / Cloud Engineer** with the ab
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-</p>
+</div>
 
 ---
+
+<!-- ====================================================== -->
+<!--                      FOOTER                            -->
+<!-- ====================================================== -->
 
 <div align="center">
 
@@ -514,7 +568,9 @@ I believe the best way to learn technology is through hands-on implementation, s
 
 ### 🚀 Thanks for visiting my profile!
 
-**⭐ Explore my repositories and follow my journey into Software Engineering, DevOps & Cloud Computing.**
+⭐ Explore my repositories and follow my journey into **Software Engineering, DevOps & Cloud Computing**.
+
+<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%"/>
 
