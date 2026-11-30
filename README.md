@@ -1,327 +1,494 @@
-# 👋 Hi, I'm Adarsh Ranjan
+<!-- ================= HEADER ================= -->
 
-### 💻 Software Engineer | 🧪 Software Manual Tester | 🚀 DevOps & Cloud Enthusiast
+<div align="center">
 
-I'm a **Computer Science Engineering graduate from Chitkara University** with a strong foundation in **software development and manual software testing**, and a growing focus on **DevOps and Cloud Engineering**.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Adarsh%20Ranjan&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20DevOps%20%7C%20Cloud&descAlignY=58&descSize=18" width="100%"/>
 
-I enjoy building applications, testing software for quality and reliability, and learning how to automate the journey from **code → build → test → deploy → production**.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Software+Engineer+%F0%9F%92%BB;Aspiring+DevOps+Engineer+%E2%9A%99%EF%B8%8F;AWS+Cloud+Enthusiast+%E2%98%81%EF%B8%8F;Docker+%7C+Linux+%7C+CI%2FCD;Building+%E2%80%A2+Deploying+%E2%80%A2+Automating" alt="Typing SVG"/>
 
-Currently, I'm strengthening my skills in **DevOps, Cloud Computing, CI/CD, Linux, Docker, Kubernetes, and AWS**, while continuing to develop my software engineering and testing knowledge.
+<br/>
 
----
+<img src="https://komarev.com/ghpvc/?username=adarshranjan36&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge"/>
 
-## 🚀 About Me
+<a href="https://github.com/adarshranjan36?tab=followers">
+<img src="https://img.shields.io/github/followers/adarshranjan36?style=for-the-badge&logo=github&color=blue&label=Followers"/>
+</a>
 
-* 🎓 Computer Science Engineering graduate from **Chitkara University**
-* 💻 Strong foundation in **Software Development**
-* 🧪 Good understanding of **Manual Software Testing**
-* 🔍 Familiar with **SDLC & STLC**
-* 📝 Understanding of **Test Case Design, Test Scenarios & Test Execution**
-* 🐞 Familiar with **Bug Reporting, Defect Life Cycle & Bug Tracking**
-* 🔄 Understanding of **Regression, Retesting, Smoke & Sanity Testing**
-* 🔌 Hands-on experience testing **REST APIs using Postman**
-* 📋 Familiar with **Jira** for issue tracking and project management
-* 🔧 Experience with **React, Node.js, Express & MongoDB**
-* 🐧 Currently learning **Linux & Shell Scripting**
-* 🐳 Exploring **Docker & Containerization**
-* 🔄 Learning **CI/CD and automation**
-* ☁️ Exploring **AWS Cloud**
-* ☸️ Learning **Kubernetes**
-* 🎯 Aspiring **DevOps / Cloud Engineer**
-* 📚 Passionate about learning, building, testing and improving software
+<a href="https://github.com/adarshranjan36">
+<img src="https://img.shields.io/github/stars/adarshranjan36?style=for-the-badge&logo=github&color=yellow&label=Stars"/>
+</a>
+
+</div>
 
 ---
 
-# 🛠️ Tech Stack
+<!-- ================= ABOUT ME ================= -->
 
-## 👨‍💻 Programming & Development
+# 👨‍💻 About Me
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,cpp,js,python,html,css,react,nodejs,express,mongodb,mysql" />
+Hello! I'm **Adarsh Ranjan**, a Computer Science Engineering graduate from **Chitkara University**, passionate about Software Engineering, DevOps, and Cloud Computing.
+
+I enjoy building applications, exploring cloud infrastructure, and understanding how modern applications are deployed, managed, and scaled.
+
+Currently, I'm focusing on developing practical skills in **AWS, Linux, Docker, CI/CD, Jenkins, Terraform, and Kubernetes**.
+
+<table>
+<tr>
+<td width="50%">
+
+### 🎯 Professional Focus
+
+- Software Engineering
+- DevOps Engineering
+- AWS Cloud Computing
+- Containerization
+- CI/CD Automation
+- Infrastructure as Code
+
+</td>
+<td width="50%">
+
+### ⚡ Currently Exploring
+
+- Linux & Shell Scripting
+- Docker & Containerization
+- AWS Infrastructure
+- Jenkins & GitHub Actions
+- Terraform
+- Kubernetes
+- Monitoring & Logging
+
+</td>
+</tr>
+</table>
+
+> 💡 My goal is to understand the complete software delivery lifecycle — from development to deployment, automation, and production monitoring.
+
+---
+
+<!-- ================= TECH STACK ================= -->
+
+# 🛠️ Tech Stack & Technologies
+
+### 💻 Programming & Development
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=java,cpp,js,python,html,css,react,nodejs,express,mongodb,mysql" />
 </p>
 
-## 🧪 Software Testing
+### ☁️ Cloud Computing & DevOps
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postman,jira" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,bash,jenkins,terraform,kubernetes,nginx,git,github" />
 </p>
 
-**Testing:** Manual Testing • Functional Testing • Regression Testing • Smoke Testing • API Testing
+### 🔧 Development Tools
 
-## ⚙️ DevOps & Cloud
-
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,git,github,docker,jenkins,aws,kubernetes,terraform,bash" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=vscode,postman,mongodb,mysql,postgres,github" />
 </p>
 
 ---
 
-# 🚀 Featured Projects
+<!-- ================= AWS ================= -->
 
-## 🤖 Imagify — AI Image Generation Web App
-
-A full-stack AI image generation platform built using **React and Node.js**.
-
-### Tech Stack
-
-`React` `Node.js` `Express.js` `MongoDB` `ClipDrop API`
-
-### Key Highlights
-
-* 🤖 Developed a full-stack AI image generation platform
-* 🎨 Integrated **ClipDrop API** to generate AI images from user prompts
-* ⚙️ Handled backend API calls, request routing and server-side logic using Node.js
-* 🔐 Implemented authentication-related functionality
-* 🧪 Performed API testing using **Postman**
-* 🔍 Tested Login, Signup, Authentication, Credit Purchase and Image Generation APIs
-
-### Testing Focus
-
-`API Testing` `Authentication Testing` `Functional Testing` `Request/Response Validation`
-
----
-
-## 🏠 HomeScout — Rental & Home Services Platform
-
-A full-stack platform designed for **rental listings and home service providers**.
-
-### Tech Stack
-
-`React` `Node.js` `Express.js` `MongoDB`
-
-### Key Highlights
-
-* 🏠 Built a full-stack platform for rental listings and home service providers
-* 🔎 Implemented backend-powered dynamic search and filtering
-* 📊 Designed MongoDB database schemas
-* ⭐ Developed a user review and rating system
-* 🔌 Worked with backend APIs and database integration
-
----
-
-## 🤖 Jarvis — AI Powered Voice Assistant
-
-A Python-based AI voice assistant capable of executing system commands and performing web searches.
-
-### Tech Stack
-
-`Python` `Hugging Face NLP APIs`
-
-### Key Highlights
-
-* 🎙️ Developed a voice assistant for executing system commands
-* 🌐 Implemented web search functionality
-* 🧠 Integrated **Hugging Face NLP APIs** for intelligent response generation
-* 🗣️ Implemented real-time speech-to-text interaction
-* 🔊 Implemented text-to-speech response functionality
-
----
-
-# 🧪 Software Testing Skills
-
-### 🔍 Manual Testing
-
-* Software Development Life Cycle (**SDLC**)
-* Software Testing Life Cycle (**STLC**)
-* Requirement Analysis
-* Test Scenario Creation
-* Test Case Design
-* Test Case Execution
-* Functional Testing
-* Regression Testing
-* Retesting
-* Smoke Testing
-* Sanity Testing
-* API Testing
-* Positive & Negative Testing
-* Exploratory Testing
-
-### 🐞 Defect Management
-
-* Bug Identification
-* Bug Reporting
-* Defect Life Cycle
-* Severity & Priority
-* Bug Verification
-* Defect Tracking
-* Issue Tracking
-
-### 🔌 API Testing
-
-* REST API Testing
-* HTTP Methods
-* Request & Response Validation
-* Authentication Testing
-* API Status Codes
-* Postman
-
-### 📋 Project Management
-
-* Jira
-* Issue Tracking
-* Defect Reporting
-* Project Management
-
----
-
-# ⚙️ DevOps Learning & Projects
-
-I'm currently building hands-on projects to develop practical DevOps skills.
-
-### Areas I'm Working On
-
-* 🐧 Linux
-* 🔀 Git & GitHub
-* 🌐 Networking Fundamentals
-* 🐚 Bash Scripting
-* 🐳 Docker
-* 🔄 CI/CD
-* ⚙️ Jenkins
-* ☁️ AWS
-* 🏗️ Terraform
-* ☸️ Kubernetes
-* 📊 Monitoring & Logging
-
-> 🚀 My goal is to turn my DevOps learning into real-world, production-style projects.
-
----
-
-# 🔄 My Software Delivery Journey
-
-```text
-       👨‍💻 DEVELOPMENT
-              │
-              ▼
-        🔀 Git & GitHub
-              │
-              ▼
-       🧪 SOFTWARE TESTING
-              │
-      ┌───────┴────────┐
-      │                │
-   Manual           Automation
-   Testing           & CI/CD
-      │                │
-      └───────┬────────┘
-              ▼
-          🐳 Docker
-              │
-              ▼
-          ☁️ AWS Cloud
-              │
-              ▼
-        ☸️ Kubernetes
-              │
-              ▼
-      📊 Monitoring
-              │
-              ▼
-       🚀 Production
-```
-
----
-
-# 📈 My DevOps Roadmap
-
-```text
-Linux
-  ↓
-Git & GitHub
-  ↓
-Networking
-  ↓
-Shell Scripting
-  ↓
-Docker
-  ↓
-CI/CD
-  ↓
-Jenkins / GitHub Actions
-  ↓
-AWS
-  ↓
-Terraform
-  ↓
-Kubernetes
-  ↓
-Monitoring & Observability
-  ↓
-Real-World DevOps Projects
-```
-
----
-
-# 🏆 Achievements
-
-* 🏅 Participant — **Smart India Hackathon (SIH)**
-* 📜 Received **Appreciation Letter from Chitkara University**
-
----
-
-# 📊 GitHub Stats
+# ☁️ AWS Cloud Skills
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=adarshranjan36&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adarshranjan36&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+<img src="https://img.shields.io/badge/Amazon%20Web%20Services-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900"/>
 </p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🖥️ Compute & Storage
+
+- Amazon EC2
+- Amazon S3
+- Amazon EBS
+- AWS Lambda
+
+### 🌐 Networking
+
+- Amazon VPC
+- Public & Private Subnets
+- Internet Gateway
+- NAT Gateway
+- Route Tables
+- VPC Endpoints
+
+</td>
+<td width="50%" valign="top">
+
+### 🔐 Security & Database
+
+- AWS IAM
+- Security Groups
+- Amazon RDS
+- Database Connectivity
+
+### 📊 Monitoring & Scaling
+
+- Amazon CloudWatch
+- Application Load Balancer
+- Cloud Monitoring
+- Logging & Troubleshooting
+
+</td>
+</tr>
+</table>
 
 ---
 
-# 🔥 GitHub Streak
+<!-- ================= DEVOPS ================= -->
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=adarshranjan36&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-# 🎯 Currently Learning
+# ⚙️ DevOps & Infrastructure
 
 <p align="center">
 
 <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
 <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white"/>
 <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
+
+</p>
+
+| Technology | Areas of Interest |
+|---|---|
+| Linux | Commands, Permissions, Processes, Services |
+| Git & GitHub | Version Control, Branching, Merging |
+| Docker | Images, Containers, Volumes, Networks |
+| Jenkins | CI/CD Pipelines |
+| GitHub Actions | Workflow Automation |
+| AWS | Cloud Infrastructure & Deployment |
+| Terraform | Infrastructure as Code |
+| Kubernetes | Container Orchestration |
+| Nginx | Web Server & Reverse Proxy |
+| CloudWatch | Monitoring & Logging |
+
+---
+
+<!-- ================= PROJECTS ================= -->
+
+# 🚀 Featured Projects
+
+### 🤖 01. Imagify — AI Image Generation Platform
+
+<p>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+</p>
+
+A full-stack AI image generation platform that transforms text prompts into AI-generated images.
+
+**Key Features**
+
+- Integrated ClipDrop API for AI image generation.
+- Developed backend REST APIs using Node.js and Express.
+- Implemented authentication-related functionality.
+- Integrated MongoDB for data management.
+- Built an interactive React frontend.
+- Tested API functionality using Postman.
+
+---
+
+### 🏠 02. HomeScout — Rental & Home Services Platform
+
+<p>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+</p>
+
+A full-stack platform designed to connect users with rental properties and home service providers.
+
+**Key Features**
+
+- Property listing and dynamic search.
+- Backend-powered filtering functionality.
+- MongoDB database integration.
+- REST API development.
+- User reviews and rating functionality.
+- React-based frontend.
+
+---
+
+### 🤖 03. Jarvis — AI-Powered Voice Assistant
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+</p>
+
+A Python-based voice assistant capable of executing supported system commands and performing web searches.
+
+**Key Features**
+
+- Voice-controlled interaction.
+- Speech-to-text functionality.
+- Text-to-speech responses.
+- Hugging Face NLP API integration.
+- Web search functionality.
+- System command execution.
+
+---
+
+<!-- ================= DEVOPS PROJECTS ================= -->
+
+# 🐳 DevOps & Cloud Projects
+
+### 01. Nginx Web Server Deployment Using Docker
+
+**Technologies:** Docker | Nginx | Linux | AWS EC2 | HTML
+
+- Created a custom Dockerfile using the official Nginx image.
+- Built a custom Docker image.
+- Deployed a static HTML website inside a Docker container.
+- Configured port mapping and container management.
+- Deployed the containerized application on AWS EC2.
+
+### 02. Student Management Application Deployment
+
+**Technologies:** Java | Apache Tomcat | Docker | AWS EC2 | Amazon RDS
+
+- Containerized a Java-based web application.
+- Deployed the application on an AWS EC2 instance.
+- Configured Apache Tomcat for application hosting.
+- Integrated the application with Amazon RDS.
+- Worked with database connectivity and security groups.
+- Managed Docker containers and application logs.
+
+### 03. AWS Infrastructure & Application Hosting
+
+**Technologies:** AWS EC2 | VPC | RDS | ALB | Nginx | CloudWatch
+
+- Configured AWS VPC networking.
+- Worked with public and private subnets.
+- Configured Internet Gateway and NAT Gateway.
+- Created and configured route tables.
+- Worked with Application Load Balancers.
+- Configured Amazon RDS connectivity.
+- Explored CloudWatch monitoring and logging.
+
+---
+
+<!-- ================= DEVOPS LIFECYCLE ================= -->
+
+# 🔄 DevOps Lifecycle
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/01_Development-20232A?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<br/>⬇️<br/>
+<img src="https://img.shields.io/badge/02_Version_Control-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<br/>⬇️<br/>
+<img src="https://img.shields.io/badge/03_CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+<br/>⬇️<br/>
+<img src="https://img.shields.io/badge/04_Containerization-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<br/>⬇️<br/>
+<img src="https://img.shields.io/badge/05_Cloud_Deployment-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<br/>⬇️<br/>
+<img src="https://img.shields.io/badge/06_Orchestration-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+<br/>⬇️<br/>
+<img src="https://img.shields.io/badge/07_Monitoring-4B8BBE?style=for-the-badge&logo=grafana&logoColor=white"/>
+<br/>⬇️<br/>
+<img src="https://img.shields.io/badge/08_Production-00A86B?style=for-the-badge&logo=linux&logoColor=white"/>
 
 </p>
 
 ---
 
-# 💼 Career Objective
+<!-- ================= LEARNING ================= -->
 
-I'm looking for opportunities where I can combine my knowledge of **software development, software testing, and DevOps** to contribute to building reliable and high-quality software systems.
+# 📚 Currently Learning
 
-I'm particularly interested in:
+<table>
+<tr>
+<td align="center" width="25%">
 
-```text
-Software Development
-        +
-Manual Software Testing
-        +
-API Testing
-        +
-CI/CD Automation
-        +
-Cloud Infrastructure
-        +
-Containerization
-        +
-Infrastructure as Code
-        +
-Monitoring & Observability
-```
+<img src="https://skillicons.dev/icons?i=linux" width="45"/>
 
-My goal is to become a well-rounded engineer who understands the complete software lifecycle — from **development and testing to deployment and production**.
+**Linux**
+
+</td>
+<td align="center" width="25%">
+
+<img src="https://skillicons.dev/icons?i=docker" width="45"/>
+
+**Docker**
+
+</td>
+<td align="center" width="25%">
+
+<img src="https://skillicons.dev/icons?i=jenkins" width="45"/>
+
+**Jenkins**
+
+</td>
+<td align="center" width="25%">
+
+<img src="https://skillicons.dev/icons?i=aws" width="45"/>
+
+**AWS**
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+<img src="https://skillicons.dev/icons?i=terraform" width="45"/>
+
+**Terraform**
+
+</td>
+<td align="center">
+
+<img src="https://skillicons.dev/icons?i=kubernetes" width="45"/>
+
+**Kubernetes**
+
+</td>
+<td align="center">
+
+<img src="https://skillicons.dev/icons?i=bash" width="45"/>
+
+**Bash**
+
+</td>
+<td align="center">
+
+<img src="https://skillicons.dev/icons?i=nginx" width="45"/>
+
+**Nginx**
+
+</td>
+</tr>
+</table>
 
 ---
 
-# 📫 Connect With Me
+<!-- ================= ROADMAP ================= -->
 
-<p align="left">
+# 🗺️ My DevOps Roadmap
+
+```text
+                 DEVOPS ENGINEERING
+                         |
+             +-----------+-----------+
+             |                       |
+          LINUX                   NETWORKING
+             |                       |
+             +-----------+-----------+
+                         |
+                    GIT & GITHUB
+                         |
+                  SHELL SCRIPTING
+                         |
+                  DOCKER & CONTAINERS
+                         |
+                    CI/CD PIPELINES
+                         |
+                 JENKINS / GITHUB ACTIONS
+                         |
+                     AWS CLOUD
+                         |
+                  TERRAFORM / IaC
+                         |
+                    KUBERNETES
+                         |
+              MONITORING & OBSERVABILITY
+                         |
+                  REAL-WORLD PROJECTS
+```
+
+---
+
+<!-- ================= ACHIEVEMENTS ================= -->
+
+# 🏆 Achievements
+
+- 🏅 Participant — **Smart India Hackathon (SIH)**
+- 📜 Received an **Appreciation Letter from Chitkara University**
+
+---
+
+<!-- ================= GITHUB STATS ================= -->
+
+# 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=adarshranjan36&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adarshranjan36&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+# 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=adarshranjan36&theme=tokyonight&hide_border=true&background=0D1117" width="75%"/>
+
+</div>
+
+---
+
+# 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=adarshranjan36&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" width="100%"/>
+
+</div>
+
+---
+
+# 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=adarshranjan36&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+
+</div>
+
+---
+
+<!-- ================= CAREER OBJECTIVE ================= -->
+
+# 💼 Career Objective
+
+I'm looking for opportunities in **DevOps Engineering, Cloud Engineering, and Software Engineering** where I can apply my technical knowledge, work on real-world infrastructure challenges, and contribute to building scalable and reliable applications.
+
+My areas of interest include:
+
+- ☁️ Cloud Infrastructure & AWS
+- 🐧 Linux System Administration
+- 🐳 Docker & Containerization
+- ⚙️ CI/CD Automation
+- 🏗️ Infrastructure as Code
+- ☸️ Kubernetes & Orchestration
+- 📊 Monitoring & Observability
+
+My long-term goal is to become a skilled **DevOps / Cloud Engineer** with the ability to build, deploy, automate, and maintain production-ready infrastructure.
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+# 🤝 Let's Connect
+
+<p align="center">
 
 <a href="https://github.com/adarshranjan36">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -335,18 +502,20 @@ My goal is to become a well-rounded engineer who understands the complete softwa
 
 ---
 
-# 💡 My Philosophy
+<div align="center">
 
-> **Learn → Build → Test → Break → Debug → Improve → Repeat.**
+### 💡 My Engineering Philosophy
 
-I believe great software isn't just about writing code. It's about **building the right solution, testing it thoroughly, automating what can be automated, and continuously improving it.**
+**Learn → Build → Deploy → Automate → Monitor → Improve**
 
----
+I believe the best way to learn technology is through hands-on implementation, solving real-world problems, and continuously improving.
 
-<p align="center">
+<br/>
 
 ### 🚀 Thanks for visiting my profile!
 
-⭐ Feel free to explore my repositories and follow my journey into **Software Engineering, Testing & DevOps**.
+**⭐ Explore my repositories and follow my journey into Software Engineering, DevOps & Cloud Computing.**
 
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%"/>
+
+</div>
