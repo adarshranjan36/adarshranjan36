@@ -1,577 +1,188 @@
-<!-- ====================================================== -->
-<!--                    HEADER SECTION                      -->
-<!-- ====================================================== -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Adarsh%20Ranjan&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20DevOps%20%7C%20Cloud&descAlignY=58&descSize=18" width="100%"/>
+# Hi, I'm Adarsh Ranjan 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Software+Engineer+%F0%9F%92%BB;Aspiring+DevOps+Engineer+%E2%9A%99%EF%B8%8F;AWS+Cloud+Enthusiast+%E2%98%81%EF%B8%8F;Docker+%7C+Linux+%7C+CI%2FCD;Building+%E2%80%A2+Deploying+%E2%80%A2+Automating" alt="Typing SVG"/>
+### Software Engineer | Aspiring DevOps Engineer | AWS Cloud Enthusiast
 
-<br/>
+I enjoy building applications, working with cloud infrastructure, and learning how to deploy, automate, and monitor reliable systems.
 
-<img src="https://komarev.com/ghpvc/?username=adarshranjan36&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge"/>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/adarshranjan36)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/imadarshhh/)
 
-<a href="https://github.com/adarshranjan36?tab=followers">
-<img src="https://img.shields.io/github/followers/adarshranjan36?style=for-the-badge&logo=github&color=blue&label=Followers"/>
-</a>
-
-<a href="https://github.com/adarshranjan36">
-<img src="https://img.shields.io/github/stars/adarshranjan36?style=for-the-badge&logo=github&color=yellow&label=Stars"/>
-</a>
+![Profile Views](https://komarev.com/ghpvc/?username=adarshranjan36&label=Profile%20Views&color=0e75b6&style=flat)
 
 </div>
 
 ---
 
-<!-- ====================================================== -->
-<!--                     ABOUT ME                           -->
-<!-- ====================================================== -->
+## 👨‍💻 About Me
 
-# 👨‍💻 About Me
-
-Hello! I'm **Adarsh Ranjan**, a Computer Science Engineering graduate from **Chitkara University**, passionate about Software Engineering, DevOps, and Cloud Computing.
-
-I enjoy building applications, exploring cloud infrastructure, and understanding how modern applications are developed, deployed, managed, and scaled.
-
-Currently, I'm focusing on developing practical skills in **AWS, Linux, Docker, CI/CD, Jenkins, Terraform, and Kubernetes**.
-
-My goal is to understand the complete software delivery lifecycle — from writing code to deploying, automating, and monitoring applications in production environments.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🎯 Professional Focus
-
-- Software Engineering
-- DevOps Engineering
-- AWS Cloud Computing
-- Containerization
-- CI/CD Automation
-- Infrastructure as Code
-
-</td>
-
-<td width="50%" valign="top">
-
-### ⚡ Currently Exploring
-
-- Linux & Shell Scripting
-- Docker & Containerization
-- AWS Infrastructure
-- Jenkins & GitHub Actions
-- Terraform
-- Kubernetes
-- Monitoring & Logging
-
-</td>
-</tr>
-</table>
+- 🎓 Computer Science Engineering graduate from **Chitkara University**.
+- ☁️ Interested in **AWS, Cloud Computing, and DevOps Engineering**.
+- 🐳 Practicing containerization and application deployment using **Docker**.
+- ⚙️ Learning **CI/CD, Jenkins, Terraform, and Kubernetes**.
+- 💻 Comfortable working with application development and REST APIs.
+- 🚀 Focused on building practical projects and improving through hands-on learning.
 
 ---
 
-<!-- ====================================================== -->
-<!--                    TECH STACK                          -->
-<!-- ====================================================== -->
+## 🛠️ Tech Stack
 
-# 🛠️ Tech Stack & Technologies
+### Programming & Development
 
-### 💻 Programming Languages & Development
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=java,cpp,js,python,html,css,react,nodejs,express,mongodb,mysql" />
-</p>
+### Cloud & DevOps
 
-### ☁️ Cloud Computing & DevOps
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=aws,docker,linux,bash,jenkins,terraform,kubernetes,nginx,git,github" />
-</p>
+### Databases & Tools
 
-### 🔧 Development Tools
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=vscode,postman,github,mongodb,mysql,postgres" />
-</p>
-
----
-
-<!-- ====================================================== -->
-<!--                     AWS SKILLS                         -->
-<!-- ====================================================== -->
-
-# ☁️ AWS Cloud Skills
-
-<p align="center">
-<img src="https://img.shields.io/badge/Amazon%20Web%20Services-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900"/>
-</p>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🖥️ Compute & Storage
-
-- Amazon EC2
-- Amazon S3
-- Amazon EBS
-- AWS Lambda
-
-### 🌐 Networking
-
-- Amazon VPC
-- Public & Private Subnets
-- Internet Gateway
-- NAT Gateway
-- Route Tables
-- VPC Endpoints
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🔐 Security & Database
-
-- AWS IAM
-- Security Groups
-- Amazon RDS
-- Database Connectivity
-
-### 📊 Monitoring & Scaling
-
-- Amazon CloudWatch
-- Application Load Balancer
-- Cloud Monitoring
-- Logging & Troubleshooting
-
-</td>
-</tr>
-</table>
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ---
 
-<!-- ====================================================== -->
-<!--                    DEVOPS SKILLS                       -->
-<!-- ====================================================== -->
+## ☁️ AWS & DevOps Knowledge
 
-# ⚙️ DevOps & Infrastructure
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
-
-</p>
-
-| Technology | Areas of Interest |
+| Area | Technologies / Concepts |
 |---|---|
-| Linux | Commands, Permissions, Processes, Services |
-| Git & GitHub | Version Control, Branching, Merging |
-| Docker | Images, Containers, Volumes, Networks |
-| Jenkins | CI/CD Pipelines |
-| GitHub Actions | Workflow Automation |
-| AWS | Cloud Infrastructure & Deployment |
-| Terraform | Infrastructure as Code |
-| Kubernetes | Container Orchestration |
-| Nginx | Web Server & Reverse Proxy |
-| CloudWatch | Monitoring & Logging |
+| Compute & Storage | EC2, S3, EBS, Lambda |
+| Networking | VPC, Subnets, Route Tables, Internet Gateway, NAT Gateway, VPC Endpoints |
+| Security | IAM, Security Groups |
+| Database | Amazon RDS, PostgreSQL, Database Connectivity |
+| Monitoring & Scaling | CloudWatch, Application Load Balancer |
+| Containers | Docker Images, Containers, Volumes, Networks |
+| Orchestration | Kubernetes Fundamentals |
+| CI/CD & IaC | Jenkins, GitHub Actions, Terraform Fundamentals |
+| Web Server | Nginx |
 
 ---
 
-<!-- ====================================================== -->
-<!--                    PROJECTS                            -->
-<!-- ====================================================== -->
+## 🚀 Featured Projects
 
-# 🚀 Featured Projects
+### 1. Imagify — AI Image Generation Platform
 
-## 🤖 01. Imagify — AI Image Generation Platform
+**Tech:** React · Node.js · Express.js · MongoDB · ClipDrop API
 
-<p>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/ClipDrop_API-6C63FF?style=flat-square"/>
-</p>
-
-A full-stack AI image generation platform that transforms text prompts into AI-generated images.
-
-**Key Features**
-
-- Integrated ClipDrop API for AI image generation.
+- Built a full-stack platform that generates images from text prompts.
+- Integrated the ClipDrop API for AI image generation.
 - Developed backend REST APIs using Node.js and Express.
-- Implemented authentication-related functionality.
+- Added authentication-related functionality and MongoDB data management.
+- Tested API endpoints using Postman.
+
+### 2. HomeScout — Rental & Home Services Platform
+
+**Tech:** React · Node.js · Express.js · MongoDB
+
+- Developed a platform for rental property discovery and home services.
+- Implemented property listings and search/filter functionality.
 - Integrated MongoDB for data management.
-- Built an interactive React frontend.
-- Tested API functionality using Postman.
+- Built REST APIs and a React-based user interface.
+
+### 3. Jarvis — AI-Powered Voice Assistant
+
+**Tech:** Python · Hugging Face
+
+- Created a voice-based assistant for supported system commands and web searches.
+- Implemented speech-to-text and text-to-speech functionality.
+- Integrated a Hugging Face NLP API.
 
 ---
 
-## 🏠 02. HomeScout — Rental & Home Services Platform
+## 🐳 DevOps & Cloud Projects
 
-<p>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-</p>
+### 1. Nginx Deployment Using Docker
 
-A full-stack platform designed to connect users with rental properties and home service providers.
+**Tech:** Docker · Nginx · Linux · AWS EC2
 
-**Key Features**
-
-- Property listing and dynamic search.
-- Backend-powered filtering functionality.
-- MongoDB database integration.
-- REST API development.
-- User reviews and rating functionality.
-- React-based frontend.
-
----
-
-## 🤖 03. Jarvis — AI-Powered Voice Assistant
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-</p>
-
-A Python-based voice assistant capable of executing supported system commands and performing web searches.
-
-**Key Features**
-
-- Voice-controlled interaction.
-- Speech-to-text functionality.
-- Text-to-speech responses.
-- Hugging Face NLP API integration.
-- Web search functionality.
-- System command execution.
-
----
-
-<!-- ====================================================== -->
-<!--                  DEVOPS PROJECTS                       -->
-<!-- ====================================================== -->
-
-# 🐳 DevOps & Cloud Projects
-
-### 01. Nginx Web Server Deployment Using Docker
-
-**Technologies:** Docker | Nginx | Linux | AWS EC2 | HTML
-
-- Created a custom Dockerfile using the official Nginx image.
-- Built a custom Docker image.
-- Deployed a static HTML website inside a Docker container.
-- Configured port mapping and container management.
+- Created a custom Docker image using the official Nginx image.
+- Served a static HTML page through an Nginx container.
+- Configured port mapping and managed the container.
 - Deployed the containerized application on AWS EC2.
 
-### 02. Student Management Application Deployment
+### 2. Student Management Application Deployment
 
-**Technologies:** Java | Apache Tomcat | Docker | AWS EC2 | Amazon RDS
+**Tech:** Java · Apache Tomcat · Docker · AWS EC2 · Amazon RDS
 
-- Containerized a Java-based web application.
-- Deployed the application on an AWS EC2 instance.
-- Configured Apache Tomcat for application hosting.
-- Integrated the application with Amazon RDS.
-- Worked with database connectivity and security groups.
-- Managed Docker containers and application logs.
+- Containerized and deployed a Java web application.
+- Configured Apache Tomcat to host the application.
+- Connected the application to Amazon RDS.
+- Worked with database connectivity, security groups, and application logs.
 
-### 03. AWS Infrastructure & Application Hosting
+### 3. AWS Infrastructure & Application Hosting
 
-**Technologies:** AWS EC2 | VPC | RDS | ALB | Nginx | CloudWatch
+**Tech:** AWS VPC · EC2 · RDS · ALB · Nginx · CloudWatch
 
-- Configured AWS VPC networking.
-- Worked with public and private subnets.
-- Configured Internet Gateway and NAT Gateway.
-- Created and configured route tables.
-- Worked with Application Load Balancers.
-- Configured Amazon RDS connectivity.
+- Configured VPC networking and public/private subnets.
+- Worked with Internet Gateway, NAT Gateway, and route tables.
+- Configured Application Load Balancer and RDS connectivity.
 - Explored CloudWatch monitoring and logging.
 
 ---
 
-<!-- ====================================================== -->
-<!--                    DEVOPS LIFECYCLE                    -->
-<!-- ====================================================== -->
+## 📚 Currently Learning
 
-# 🔄 DevOps Lifecycle
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/01_Development-20232A?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-
-<br/>⬇️<br/>
-
-<img src="https://img.shields.io/badge/02_Version_Control-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-
-<br/>⬇️<br/>
-
-<img src="https://img.shields.io/badge/03_CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-
-<br/>⬇️<br/>
-
-<img src="https://img.shields.io/badge/04_Containerization-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-
-<br/>⬇️<br/>
-
-<img src="https://img.shields.io/badge/05_Cloud_Deployment-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-
-<br/>⬇️<br/>
-
-<img src="https://img.shields.io/badge/06_Orchestration-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-
-<br/>⬇️<br/>
-
-<img src="https://img.shields.io/badge/07_Monitoring-4B8BBE?style=for-the-badge&logo=grafana&logoColor=white"/>
-
-<br/>⬇️<br/>
-
-<img src="https://img.shields.io/badge/08_Production-00A86B?style=for-the-badge&logo=linux&logoColor=white"/>
-
-</p>
+- Linux administration and shell scripting
+- Docker and container management
+- AWS infrastructure and networking
+- Jenkins and CI/CD pipelines
+- Terraform and Infrastructure as Code
+- Kubernetes and container orchestration
+- Monitoring and logging
 
 ---
 
-<!-- ====================================================== -->
-<!--                   CURRENTLY LEARNING                   -->
-<!-- ====================================================== -->
-
-# 📚 Currently Learning
-
-<table>
-<tr>
-<td align="center" width="25%">
-
-<img src="https://skillicons.dev/icons?i=linux" width="45"/>
-
-**Linux**
-
-</td>
-
-<td align="center" width="25%">
-
-<img src="https://skillicons.dev/icons?i=docker" width="45"/>
-
-**Docker**
-
-</td>
-
-<td align="center" width="25%">
-
-<img src="https://skillicons.dev/icons?i=jenkins" width="45"/>
-
-**Jenkins**
-
-</td>
-
-<td align="center" width="25%">
-
-<img src="https://skillicons.dev/icons?i=aws" width="45"/>
-
-**AWS**
-
-</td>
-</tr>
-
-<tr>
-<td align="center">
-
-<img src="https://skillicons.dev/icons?i=terraform" width="45"/>
-
-**Terraform**
-
-</td>
-
-<td align="center">
-
-<img src="https://skillicons.dev/icons?i=kubernetes" width="45"/>
-
-**Kubernetes**
-
-</td>
-
-<td align="center">
-
-<img src="https://skillicons.dev/icons?i=bash" width="45"/>
-
-**Bash**
-
-</td>
-
-<td align="center">
-
-<img src="https://skillicons.dev/icons?i=nginx" width="45"/>
-
-**Nginx**
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ====================================================== -->
-<!--                     ROADMAP                            -->
-<!-- ====================================================== -->
-
-# 🗺️ My DevOps Roadmap
-
-```text
-                 DEVOPS ENGINEERING
-                         |
-             +-----------+-----------+
-             |                       |
-          LINUX                   NETWORKING
-             |                       |
-             +-----------+-----------+
-                         |
-                    GIT & GITHUB
-                         |
-                  SHELL SCRIPTING
-                         |
-                  DOCKER & CONTAINERS
-                         |
-                    CI/CD PIPELINES
-                         |
-                 JENKINS / GITHUB ACTIONS
-                         |
-                     AWS CLOUD
-                         |
-                  TERRAFORM / IaC
-                         |
-                    KUBERNETES
-                         |
-              MONITORING & OBSERVABILITY
-                         |
-                  REAL-WORLD PROJECTS
-```
-
----
-
-<!-- ====================================================== -->
-<!--                    ACHIEVEMENTS                        -->
-<!-- ====================================================== -->
-
-# 🏆 Achievements
+## 🏆 Achievements
 
 - 🏅 Participant — **Smart India Hackathon (SIH)**
 - 📜 Received an **Appreciation Letter from Chitkara University**
 
 ---
 
-<!-- ====================================================== -->
-<!--                   GITHUB ANALYTICS                     -->
-<!-- ====================================================== -->
-
-# 📊 GitHub Analytics
+## 📈 GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adarshranjan36&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="55%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=adarshranjan36&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity"/>
 
 </div>
 
 ---
 
-# 🔥 Contribution Streak
+## 🎯 Career Focus
 
-<div align="center">
+I am looking for opportunities in **DevOps Engineering, Cloud Engineering, and Software Engineering** where I can apply my technical knowledge, learn from experienced teams, and contribute to real-world projects.
 
-<img src="https://streak-stats.demolab.com/?user=adarshranjan36&theme=tokyonight&hide_border=true&background=0D1117" width="75%"/>
-
-</div>
+My goal is to keep learning and develop the skills needed to build, deploy, automate, and maintain reliable applications and cloud infrastructure.
 
 ---
 
-# 🏆 GitHub Trophies
+## 🤝 Let's Connect
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=adarshranjan36&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" width="100%"/>
+[![GitHub](https://img.shields.io/badge/GitHub-adarshranjan36-181717?style=for-the-badge&logo=github)](https://github.com/adarshranjan36)
 
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/imadarshhh/)
 
----
-
-# 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=adarshranjan36&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
-</div>
-
----
-
-<!-- ====================================================== -->
-<!--                    CAREER OBJECTIVE                    -->
-<!-- ====================================================== -->
-
-# 💼 Career Objective
-
-I'm looking for opportunities in **DevOps Engineering, Cloud Engineering, and Software Engineering** where I can apply my technical knowledge, work on real-world infrastructure challenges, and contribute to building scalable and reliable applications.
-
-### Areas of Interest
-
-- ☁️ Cloud Infrastructure & AWS
-- 🐧 Linux System Administration
-- 🐳 Docker & Containerization
-- ⚙️ CI/CD Automation
-- 🏗️ Infrastructure as Code
-- ☸️ Kubernetes & Orchestration
-- 📊 Monitoring & Observability
-
-My long-term goal is to become a skilled **DevOps / Cloud Engineer** with the ability to build, deploy, automate, and maintain production-ready infrastructure.
-
----
-
-<!-- ====================================================== -->
-<!--                      CONTACT                           -->
-<!-- ====================================================== -->
-
-# 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://github.com/adarshranjan36">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/imadarshhh/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<!-- ====================================================== -->
-<!--                      FOOTER                            -->
-<!-- ====================================================== -->
-
-<div align="center">
-
-### 💡 My Engineering Philosophy
-
-**Learn → Build → Deploy → Automate → Monitor → Improve**
-
-I believe the best way to learn technology is through hands-on implementation, solving real-world problems, and continuously improving.
-
-<br/>
-
-### 🚀 Thanks for visiting my profile!
-
-⭐ Explore my repositories and follow my journey into **Software Engineering, DevOps & Cloud Computing**.
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%"/>
+### Learn · Build · Deploy · Automate · Improve
 
 </div>
