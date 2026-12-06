@@ -161,7 +161,7 @@ I enjoy building applications, working with cloud infrastructure, and learning h
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=adarshranjan36&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity"/>
+<img src="https://github-act-graph.rodriaum.com/graph?username=adarshranjan36&theme=tokyo-night" width="100%" alt="GitHub Contribution Activity"/>
 
 </div>
 
