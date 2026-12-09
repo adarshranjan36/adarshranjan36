@@ -1,4 +1,4 @@
-```html
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Adarsh%20Ranjan&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
@@ -206,4 +206,3 @@ I'm interested in solving real-world infrastructure challenges, automating deplo
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%" />
 
 </div>
-```
