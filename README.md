@@ -1,12 +1,15 @@
+```html
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00BFFF&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Adarsh+Ranjan+%F0%9F%91%8B;Aspiring+DevOps+Engineer+%E2%9A%99%EF%B8%8F;AWS+Cloud+Enthusiast+%E2%98%81%EF%B8%8F;Building+%7C+Deploying+%7C+Automating" alt="Typing Animation" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Adarsh%20Ranjan&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00BFFF&center=true&vCenter=true&width=750&lines=Aspiring+DevOps+Engineer;AWS+Cloud+Enthusiast;Docker+%7C+Kubernetes+%7C+Jenkins;Building+%2C+Deploying+%2C+Automating" />
 
 <br>
 
 ### ☁️ Aspiring DevOps Engineer | AWS Cloud Enthusiast
 
-**Building Infrastructure | Automating Deployments | Exploring Cloud Technologies**
+**Building Infrastructure • Automating Deployments • Exploring Cloud Technologies**
 
 <br>
 
@@ -17,10 +20,6 @@
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=adarshranjan36&label=PROFILE+VIEWS&color=00BFFF&style=for-the-badge" alt="Profile Views" />
-
 </div>
 
 ---
@@ -29,7 +28,7 @@
 
 Hello! I'm **Adarsh Ranjan**, a Computer Science Engineering graduate from **Chitkara University**, passionate about Cloud Computing and DevOps Engineering.
 
-I enjoy working with cloud infrastructure, containerization, automation, and deployment technologies. I love exploring how modern applications are deployed, managed, monitored, and scaled in production environments.
+I enjoy working with cloud infrastructure, containerization, automation, and deployment technologies. I'm interested in understanding how modern applications are deployed, managed, monitored, and scaled in production environments.
 
 Currently, I'm focusing on developing practical skills in:
 
@@ -41,19 +40,23 @@ Currently, I'm focusing on developing practical skills in:
 - 🏗️ Infrastructure as Code using Terraform
 - 📊 Monitoring, Logging and Observability
 
-**My goal:** To become a skilled DevOps / Cloud Engineer and contribute to building scalable, reliable, and automated infrastructure.
+**My Goal:** To become a skilled DevOps / Cloud Engineer capable of building, deploying, automating, and maintaining scalable infrastructure.
 
 ---
 
-## ⚡ Technical Skills
+## ⚡ Tech Stack
 
-### ☁️ Cloud Computing – AWS
+### ☁️ Cloud Platform
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=aws" />
-</p>
+<div align="left">
 
-| Category | AWS Services |
+<img src="https://skillicons.dev/icons?i=aws" height="55" />
+
+</div>
+
+**AWS Services & Concepts**
+
+| Category | Technologies |
 |---|---|
 | Compute | EC2, AWS Lambda |
 | Storage | S3, EBS |
@@ -66,9 +69,11 @@ Currently, I'm focusing on developing practical skills in:
 
 ### 🐳 DevOps & Infrastructure
 
-<p align="left">
+<div align="left">
+
 <img src="https://skillicons.dev/icons?i=linux,bash,docker,kubernetes,jenkins,terraform,nginx" />
-</p>
+
+</div>
 
 | Technology | Knowledge |
 |---|---|
@@ -81,23 +86,27 @@ Currently, I'm focusing on developing practical skills in:
 | GitHub Actions | Workflow Automation |
 | Bash | Shell Scripting Fundamentals |
 
-### 🔧 Version Control & Tools
+### 🔧 Development Tools
 
-<p align="left">
+<div align="left">
+
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-</p>
+
+</div>
 
 ### 🗄️ Databases
 
-<p align="left">
+<div align="left">
+
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" />
-</p>
+
+</div>
 
 ---
 
-## 🚀 DevOps & Cloud Projects
+## 🚀 Featured DevOps & Cloud Projects
 
-### 1. 🐳 Nginx Web Server Deployment Using Docker
+### 01. 🐳 Nginx Web Server Deployment Using Docker
 
 **Technologies:** Docker | Nginx | Linux | AWS EC2 | HTML
 
@@ -107,7 +116,7 @@ Currently, I'm focusing on developing practical skills in:
 - Configured port mapping and container management.
 - Deployed the containerized application on AWS EC2.
 
-### 2. ☁️ Student Management Application Deployment
+### 02. ☁️ Student Management Application Deployment
 
 **Technologies:** AWS EC2 | Docker | Apache Tomcat | Java | Amazon RDS
 
@@ -118,7 +127,7 @@ Currently, I'm focusing on developing practical skills in:
 - Configured database connectivity and security groups.
 - Managed Docker containers and application logs.
 
-### 3. 🌐 AWS Infrastructure & Application Hosting
+### 03. 🌐 AWS Infrastructure & Application Hosting
 
 **Technologies:** AWS VPC | EC2 | RDS | ALB | Nginx | CloudWatch
 
@@ -132,45 +141,23 @@ Currently, I'm focusing on developing practical skills in:
 
 ---
 
-## 🏗️ DevOps Learning Roadmap
+## 📚 Currently Learning
 
 <div align="center">
 
+<img src="https://skillicons.dev/icons?i=linux,aws,docker,kubernetes,jenkins,terraform" />
+
+<br><br>
+
 | Technology | Learning Focus |
-|:---:|---|
+|---|---|
 | 🐧 Linux | System Administration & Shell Scripting |
-| ☁️ AWS | Cloud Infrastructure & Architecture |
-| 🐳 Docker | Containerization & Docker Networking |
+| ☁️ AWS | Cloud Architecture & Infrastructure |
+| 🐳 Docker | Containerization & Networking |
 | ☸️ Kubernetes | Container Orchestration |
 | ⚙️ Jenkins | CI/CD Pipeline Automation |
 | 🏗️ Terraform | Infrastructure as Code |
 | 📊 Monitoring | Logging & Observability |
-
-</div>
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=adarshranjan36&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adarshranjan36&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-<br><br>
-
-<img src="https://streak-stats.demolab.com?user=adarshranjan36&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=adarshranjan36&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Graph" />
 
 </div>
 
@@ -192,7 +179,7 @@ I'm actively looking for opportunities in:
 - Cloud Infrastructure Engineering
 - Junior Site Reliability Engineering
 
-I want to work on real-world infrastructure challenges, automate deployment workflows, improve application reliability, and contribute to building scalable cloud environments.
+I'm interested in solving real-world infrastructure challenges, automating deployment workflows, improving application reliability, and building scalable cloud environments.
 
 ---
 
@@ -212,10 +199,11 @@ I want to work on real-world infrastructure challenges, automate deployment work
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Learn+%E2%86%92+Build+%E2%86%92+Deploy;Automate+%E2%86%92+Monitor+%E2%86%92+Scale;Cloud+%7C+DevOps+%7C+Automation+%E2%98%81%EF%B8%8F" alt="Footer Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Learn+%E2%86%92+Build+%E2%86%92+Deploy;Automate+%E2%86%92+Monitor+%E2%86%92+Scale;Cloud+%7C+DevOps+%7C+Automation;Always+Learning+%2C+Always+Building" />
 
-<br>
+<br><br>
 
-**Thanks for visiting my profile! ⭐**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%" />
 
 </div>
+```
