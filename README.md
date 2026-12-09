@@ -1,190 +1,146 @@
-<div align="center">
+\<div align="center">
 
-# Adarsh Ranjan
+\<!-- Animated Header -->
 
-### Software Engineer | Aspiring DevOps Engineer | AWS Cloud Enthusiast
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&pause=1000&color=00BFFF&center=true&vCenter=true&width=750&lines=Hi%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=27\&pause=1000\&color=00BFFF\&center=true\&vCenter=true\&width=750\&lines=Hi%2C+I)'m+Adarsh+Ranjan+%F0%9F%91%8B;Aspiring+DevOps+Engineer+%E2%9A%99%EF%B8%8F;AWS+Cloud+Enthusiast+%E2%98%81%EF%B8%8F;Automating+Infrastructure+%7C+Building+Solutions" alt="Typing SVG" />
 
-Building Applications | Exploring Cloud | Automating Infrastructure
+\<br/>
 
-<br/>
+### ☁️ Aspiring DevOps Engineer | AWS Cloud Enthusiast
 
-<a href="https://github.com/adarshranjan36">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/imadarshhh/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+**Building | Deploying | Automating | Scaling**
 
-</div>
+\<br/>
+
+\<a href="[https://github.com/adarshranjan36](https://github.com/adarshranjan36)">
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+\<a href="[https://www.linkedin.com/in/imadarshhh/](https://www.linkedin.com/in/imadarshhh/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+
+\<img src="[https://komarev.com/ghpvc/?username=adarshranjan36&style=for-the-badge&color=00BFFF](https://komarev.com/ghpvc/?username=adarshranjan36\&style=for-the-badge\&color=00BFFF)" alt="Profile Views"/>
+
+\</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Adarsh Ranjan**, a Computer Science Engineering graduate from **Chitkara University**.
+Hello! I'm **Adarsh Ranjan**, a Computer Science Engineering graduate from **Chitkara University**, passionate about Cloud Computing and DevOps Engineering.
 
-I'm passionate about Software Engineering, Cloud Computing, and DevOps. I enjoy exploring new technologies, building applications, and understanding how modern applications are deployed and managed in production environments.
+I enjoy working with cloud infrastructure, containerization, automation, and deployment technologies. My primary interest is understanding how applications move from development to production through reliable and scalable infrastructure.
 
-Currently, I'm focusing on developing practical skills in AWS, Linux, Docker, CI/CD, Jenkins, Terraform, and Kubernetes.
+Currently, I'm strengthening my hands-on skills in:
 
-**My interests include:**
-
-- ☁️ Cloud Computing and AWS Infrastructure
-- ⚙️ DevOps and CI/CD Automation
+- ☁️ AWS Cloud Infrastructure and Services
+- 🐧 Linux Administration and Shell Scripting
 - 🐳 Docker and Containerization
-- 🐧 Linux System Administration
 - ☸️ Kubernetes and Container Orchestration
-- 💻 Software Development and Backend Engineering
+- ⚙️ CI/CD Pipelines and Jenkins
+- 🏗️ Terraform and Infrastructure as Code
+- 📊 Cloud Monitoring and Logging
+
+**My goal:** Become a skilled DevOps / Cloud Engineer capable of building, deploying, automating, and maintaining production-ready infrastructure.
 
 ---
 
-## 🛠️ Technical Skills
+## ⚡ Tech Stack
 
-### Programming Languages
+### ☁️ Cloud Platform
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,cpp,js,python" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=aws](https://skillicons.dev/icons?i=aws)" />
+\</p>
 
-### Frontend & Backend Development
+**AWS Services:**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express" />
-</p>
+- EC2, S3, EBS, Lambda
+- VPC, Subnets, Route Tables
+- Internet Gateway, NAT Gateway, VPC Endpoints
+- IAM, Security Groups
+- Application Load Balancer
+- RDS
+- CloudWatch
 
-### Cloud & DevOps
+### 🐳 DevOps & Infrastructure
 
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,linux,bash,docker,jenkins,terraform,kubernetes,nginx" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=docker,kubernetes,jenkins,terraform,nginx,linux,bash](https://skillicons.dev/icons?i=docker,kubernetes,jenkins,terraform,nginx,linux,bash)" />
+\</p>
 
-### Databases
+| Technology     | Skills                                     |
+| -------------- | ------------------------------------------ |
+| Linux          | Commands, Permissions, Processes, Services |
+| Docker         | Images, Containers, Volumes, Networks      |
+| Kubernetes     | Pods, Deployments, Services                |
+| Jenkins        | CI/CD Pipeline Fundamentals                |
+| Terraform      | Infrastructure as Code Fundamentals        |
+| Nginx          | Web Server, Reverse Proxy                  |
+| GitHub Actions | Workflow Automation                        |
+| Bash           | Shell Scripting Fundamentals               |
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" />
-</p>
+### 🔧 Development & Tools
 
-### Development Tools
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman](https://skillicons.dev/icons?i=git,github,vscode,postman)" />
+\</p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-</p>
+### 🗄️ Databases
+
+\<p> \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,postgres](https://skillicons.dev/icons?i=mysql,mongodb,postgres)" /> \</p>
 
 ---
 
 ## ☁️ AWS Cloud Knowledge
 
-| Category | Services & Concepts |
-|---|---|
-| Compute | Amazon EC2, AWS Lambda |
-| Storage | Amazon S3, Amazon EBS |
-| Networking | VPC, Subnets, Route Tables |
-| Connectivity | Internet Gateway, NAT Gateway, VPC Endpoints |
-| Security | IAM, Security Groups |
-| Database | Amazon RDS, PostgreSQL |
-| Load Balancing | Application Load Balancer |
-| Monitoring | Amazon CloudWatch |
+I have hands-on experience exploring and configuring AWS infrastructure.
+
+| AWS Category   | Services                        |
+| -------------- | ------------------------------- |
+| Compute        | EC2, Lambda                     |
+| Storage        | S3, EBS                         |
+| Networking     | VPC, Subnets, Route Tables      |
+| Connectivity   | IGW, NAT Gateway, VPC Endpoints |
+| Security       | IAM, Security Groups            |
+| Database       | RDS, PostgreSQL                 |
+| Load Balancing | Application Load Balancer       |
+| Monitoring     | CloudWatch                      |
 
 ---
 
-## ⚙️ DevOps & Infrastructure Skills
+## 🚀 Featured DevOps & Cloud Projects
 
-| Technology | Knowledge |
-|---|---|
-| Linux | Commands, Permissions, Processes, Services |
-| Git & GitHub | Version Control, Branching, Merging |
-| Docker | Images, Containers, Volumes, Networks |
-| Jenkins | CI/CD Pipeline Fundamentals |
-| GitHub Actions | Workflow Automation |
-| Terraform | Infrastructure as Code Fundamentals |
-| Kubernetes | Pods, Deployments, Services |
-| Nginx | Web Server and Reverse Proxy |
-| AWS | Cloud Infrastructure and Deployment |
+### 01. 🐳 Nginx Web Server Deployment Using Docker
 
----
-
-## 🚀 Featured Projects
-
-### 01. Imagify – AI Image Generation Platform
-
-**Technologies:** React, Node.js, Express.js, MongoDB, ClipDrop API
-
-A full-stack AI image generation platform that transforms text prompts into AI-generated images.
-
-**Key Features:**
-- Integrated ClipDrop API for AI image generation.
-- Developed REST APIs using Node.js and Express.
-- Implemented authentication-related functionality.
-- Integrated MongoDB for data management.
-- Built an interactive React frontend.
-- Tested API endpoints using Postman.
-
----
-
-### 02. HomeScout – Rental & Home Services Platform
-
-**Technologies:** React, Node.js, Express.js, MongoDB
-
-A platform designed to connect users with rental properties and home service providers.
-
-**Key Features:**
-- Property listing and search functionality.
-- Dynamic property filtering.
-- MongoDB database integration.
-- REST API development.
-- User reviews and rating functionality.
-- React-based frontend.
-
----
-
-### 03. Jarvis – AI-Powered Voice Assistant
-
-**Technologies:** Python, Hugging Face
-
-A Python-based voice assistant capable of executing supported system commands and performing web searches.
-
-**Key Features:**
-- Voice-controlled interaction.
-- Speech-to-text functionality.
-- Text-to-speech responses.
-- Hugging Face NLP API integration.
-- Web search functionality.
-- System command execution.
-
----
-
-## 🐳 DevOps & Cloud Projects
-
-### 01. Nginx Web Server Deployment Using Docker
-
-**Technologies:** Docker, Nginx, Linux, AWS EC2, HTML
+**Tech Stack:** Docker · Nginx · Linux · AWS EC2 · HTML
 
 - Created a custom Dockerfile using the official Nginx image.
-- Built and managed a custom Docker image.
+- Built and managed custom Docker images.
 - Deployed a static HTML website inside a Docker container.
-- Configured port mapping and container management.
+- Configured container port mapping and lifecycle management.
 - Deployed the containerized application on AWS EC2.
 
-### 02. Student Management Application Deployment
+### 02. ☁️ Student Management Application Deployment
 
-**Technologies:** Java, Apache Tomcat, Docker, AWS EC2, Amazon RDS
+**Tech Stack:** AWS EC2 · Docker · Apache Tomcat · Java · Amazon RDS
 
 - Containerized a Java-based web application.
-- Deployed the application on AWS EC2.
+- Deployed the application on an AWS EC2 instance.
 - Configured Apache Tomcat for application hosting.
 - Integrated the application with Amazon RDS.
-- Worked with database connectivity and security groups.
+- Configured database connectivity and security groups.
 - Managed Docker containers and application logs.
 
-### 03. AWS Infrastructure & Application Hosting
+### 03. 🌐 AWS Infrastructure & Application Hosting
 
-**Technologies:** AWS EC2, VPC, RDS, ALB, Nginx, CloudWatch
+**Tech Stack:** AWS VPC · EC2 · RDS · ALB · Nginx · CloudWatch
 
-- Configured AWS VPC networking.
+- Configured custom AWS VPC networking.
 - Worked with public and private subnets.
 - Configured Internet Gateway and NAT Gateway.
 - Created and configured route tables.
-- Worked with Application Load Balancers.
+- Explored Application Load Balancer configuration.
 - Configured Amazon RDS connectivity.
 - Explored CloudWatch monitoring and logging.
 
@@ -192,19 +148,49 @@ A Python-based voice assistant capable of executing supported system commands an
 
 ## 📚 Currently Learning
 
-<div align="center">
+\<div align="center">
 
-| Technology | Focus |
-|---|---|
-| 🐧 Linux | System Administration & Shell Scripting |
-| 🐳 Docker | Containerization & Docker Networking |
-| ☁️ AWS | Cloud Infrastructure |
-| ⚙️ Jenkins | CI/CD Automation |
-| 🏗️ Terraform | Infrastructure as Code |
-| ☸️ Kubernetes | Container Orchestration |
-| 📊 Monitoring | Logging & Observability |
+\<img src="[https://skillicons.dev/icons?i=linux,docker,kubernetes,jenkins,terraform,aws](https://skillicons.dev/icons?i=linux,docker,kubernetes,jenkins,terraform,aws)" />
 
-</div>
+\<br/>\<br/>
+
+| Area       | Learning Focus                         |
+| ---------- | -------------------------------------- |
+| Linux      | Administration & Shell Scripting       |
+| Docker     | Advanced Containerization & Networking |
+| Kubernetes | Container Orchestration                |
+| AWS        | Cloud Architecture & Infrastructure    |
+| Jenkins    | CI/CD Pipeline Automation              |
+| Terraform  | Infrastructure as Code                 |
+| Monitoring | Logging & Observability                |
+
+\</div>
+
+---
+
+## 📊 GitHub Statistics
+
+\<div align="center">
+
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=adarshranjan36&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=adarshranjan36\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)"/>
+
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=adarshranjan36&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=adarshranjan36\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
+
+\<br/>
+
+\<img src="[https://streak-stats.demolab.com?user=adarshranjan36&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=adarshranjan36\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
+
+\</div>
+
+---
+
+## 📈 Contribution Activity
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=adarshranjan36&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=adarshranjan36\&theme=tokyo-night\&hide_border=true)" width="100%" alt="Contribution Graph"/>
+
+\</div>
 
 ---
 
@@ -215,34 +201,37 @@ A Python-based voice assistant capable of executing supported system commands an
 
 ---
 
-## 🎯 Career Objective
+## 🎯 Career Focus
 
-I'm looking for opportunities in **DevOps Engineering, Cloud Engineering, and Software Engineering** where I can apply my technical knowledge, work on real-world challenges, and contribute to building scalable and reliable applications.
+I'm actively looking for opportunities in:
 
-My goal is to become a skilled DevOps / Cloud Engineer with the ability to build, deploy, automate, and maintain production-ready infrastructure.
+- DevOps Engineering
+- AWS Cloud Engineering
+- Cloud Infrastructure Engineering
+- Junior Site Reliability Engineering
+
+I'm interested in working on real-world infrastructure challenges, automating deployment processes, improving application reliability, and building scalable cloud solutions.
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Let's Connect!
 
-<div align="center">
+\<div align="center">
 
-I'm always interested in connecting with developers, engineers, and technology enthusiasts.
+### Always Learning. Always Building. Always Improving.
 
-<br/>
+\<a href="[https://github.com/adarshranjan36](https://github.com/adarshranjan36)">
+\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)"/>
+\</a>
 
-<a href="https://github.com/adarshranjan36">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
-</a>
+\<a href="[https://www.linkedin.com/in/imadarshhh/](https://www.linkedin.com/in/imadarshhh/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/>
+\</a>
 
-<a href="https://www.linkedin.com/in/imadarshhh/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
+\<br/>\<br/>
 
-<br/><br/>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=00BFFF&center=true&vCenter=true&width=650&lines=Learn+%E2%86%92+Build+%E2%86%92+Deploy;Automate+%E2%86%92+Monitor+%E2%86%92+Scale;Turning+Cloud+Ideas+Into+Reality+%E2%98%81%EF%B8%8F](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=18\&pause=1200\&color=00BFFF\&center=true\&vCenter=true\&width=650\&lines=Learn+%E2%86%92+Build+%E2%86%92+Deploy;Automate+%E2%86%92+Monitor+%E2%86%92+Scale;Turning+Cloud+Ideas+Into+Reality+%E2%98%81%EF%B8%8F)" alt="Footer Animation"/>
 
-### Learn → Build → Deploy → Automate → Improve
+**Thanks for visiting my profile! ⭐**
 
-**Thanks for visiting my profile!**
-
-</div>
+\</div>
